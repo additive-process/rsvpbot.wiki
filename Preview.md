@@ -1,0 +1,2 @@
+![Demonstrating RSVPbot's intended behavior as it's prompted with slash-R-S-V-P](https://additiveprocess.neocities.org/assets/rsvpbotpreview1.png)
+![Demonstrating RSVPbot's intended behavior as it delivers the information of the user that just clicked the RSVP button to the appropriate channel](https://additiveprocess.neocities.org/assets/rsvpbotpreview2.png)
